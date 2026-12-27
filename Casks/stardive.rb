@@ -1,9 +1,8 @@
 cask "stardive" do
-  version "0.0.26"
-  sha256 "1b029dc92b9f13895af607341d8f9aed35be48716d893f6ff555d2f88b3fc2e7"
+  version "0.0.27"
+  sha256 "abc260c2485969fd040b2ee51d0ab25399e0d0eddcdd6e971e33334541aba9e8"
 
-  url "https://github.com/starixs/StarDive/releases/download/v#{version}/StarDive-macOS.dmg",
-      verified: "github.com/starixs/StarDive/"
+  url "https://github.com/starixs/StarDive/releases/download/v#{version}/StarDive-macOS.dmg"
   name "StarDive"
   desc "Native voice-controlled desktop agent for macOS"
   homepage "https://starixs.github.io/StarDive/"
